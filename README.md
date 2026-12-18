@@ -7,7 +7,7 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=yasinfallahati&color=7B61FF&style=for-the-badge&label=PROFILE+VIEWS)
 
 <!-- Typing SVG -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7B61FF&center=true&vCenter=true&width=700&lines=Building+Intelligent+Solutions+with+Python;Automating+the+Future+%F0%9F%A4%96;From+Ideas+to+Production-Ready+Code;FastAPI+%7C+Flask+%7C+n8n+Automation+Magic+%F0%9F%9A%80;Data+Crunching+with+NumPy+%F0%9F%94%A2;Visualizing+Data+with+Matplotlib+%F0%9F%93%8A;Coffee+%E2%98%95+Code+%3D%3E+Magic+%F0%9F%9A%80)](https://git.io/typing-svg)
+![Persian-first web products, Python APIs and automation, machine learning and data](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1350&color=7B61FF&center=true&vCenter=true&width=700&lines=Persian-first%20web%20products;Python%20APIs%20and%20automation;Machine%20learning%20and%20data)
 
 <br/>
 
@@ -17,6 +17,8 @@
 [![GitHub](https://img.shields.io/badge/GitHub-yasinfallahati-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasinfallahati)
 
 <br/>
+
+**[Portfolio](https://profileyasin.vercel.app/)** · **[Projects](#selected-work)** · **[Skills](#technical-skills)** · **[GitHub activity](#contribution-activity)**
 
 <!-- Wave divider -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=2&section=header" width="100%"/>
@@ -28,6 +30,8 @@
 **Yasin Fallahati Mojavari · یاسین فلاحتی مجاوری**
 
 محصولات وب فارسی و ابزارهای اتوماسیون می‌سازم؛ از مدیریت مدرسه تا تولید محتوا برای کسب‌وکارهای کوچک.
+
+I build Persian-first web products and automation tools for schools, small businesses, and content teams.
 
 ```python
 class YasinFallahati:
@@ -64,6 +68,8 @@ dev.say_hi()
 <img src="https://raw.githubusercontent.com/aaronsilber/aaronsilber/master/assets/lines.gif" width="100%">
 </div>
 
+<a name="technical-skills"></a>
+
 ## 🛠️ Tech Stack & Skills
 
 <div align="center">
@@ -75,6 +81,7 @@ dev.say_hi()
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Backend Frameworks
+![Django](https://img.shields.io/badge/Django-0C4B33?style=for-the-badge&logo=django&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
@@ -119,18 +126,12 @@ dev.say_hi()
 
 <div align="center">
 
-| 🔧 Category | 💼 What I Do | 🎯 Impact |
-|:---:|:---|:---|
-| **⚡ FastAPI Projects** | High-performance REST APIs with async support | Scalable & fast web services |
-| **🌐 Flask Applications** | Lightweight web apps & microservices | Flexible & quick prototyping |
-| **🤖 n8n Automation** | Complex workflow automation & integrations | Seamless process automation |
-| **🤖 Telegram Bots** | Automated task bots with Python-telegram-bot | Real-world automation & engagement |
-| **🔢 NumPy & Data Processing** | Numerical computing, array operations & data analysis | Fast, efficient data handling |
-| **📊 Matplotlib Visualization** | Charts, graphs & visual data storytelling | Clear insights from raw data |
-| **🐧 Linux & Shell Scripting** | System administration, automation scripts & server management | Reliable, efficient system operations |
-| **🧠 AI Scripts** | Automation & intelligent systems | Efficiency & problem-solving |
-| **⚙️ Backend Systems** | Python scripts & API integrations | Reliable & scalable solutions |
-| **🎮 Mini Projects** | Games & experimental prototypes | Learning & creativity |
+| 🔧 Focus | 💼 Example |
+|:---|:---|
+| **🌐 Persian-first web apps** | Attendance and grade workflows in SchoolHelper |
+| **🎬 Content tools** | Editable story templates and video-editing requests in the Postino demo |
+| **⚙️ Workflow automation** | Nightly edition-building for Nabz Farda |
+| **🤖 Local AI** | Voice commands through Telegram in Voice Desk |
 
 </div>
 
@@ -219,6 +220,8 @@ Phase 4️⃣   → 🌐 Full-Stack Excellence (Planning)
 
 ---
 
+<a name="selected-work"></a>
+
 ## 💡 Featured Projects · پروژه‌های منتخب
 
 | Project | What it does | Explore |
@@ -229,6 +232,8 @@ Phase 4️⃣   → 🌐 Full-Stack Excellence (Planning)
 | **Voice Desk** | Local-first voice commands for a Linux desktop through Telegram | [Source](https://github.com/yasinfallahati/voice-desk) |
 
 ---
+
+<a name="contribution-activity"></a>
 
 ## 📈 Activity & Contributions
 
