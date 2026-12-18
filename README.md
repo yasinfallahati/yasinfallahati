@@ -1,10 +1,16 @@
-<img src="./assets/portfolio-hero.svg" width="1200" alt="Yasin Fallahati Mojavari, full-stack developer and AI automation builder">
+<div align="center">
+
+<img src="./assets/profile-wave-v2.svg" width="1040" alt="Yasin Fallahati Mojavari, full-stack developer and AI automation builder">
+
+<img src="./assets/profile-typing-v2.svg" width="740" alt="Persian-first web products and AI automation">
+
+**[Portfolio](https://profileyasin.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/yasin-fallahati-490666444/)** · **[Telegram](https://t.me/yasinfallahatiiii)**
+
+</div>
 
 # Yasin Fallahati Mojavari
 
 I build Persian-first web products and automate everyday work, from managing classrooms to preparing content for small businesses.
-
-**[Portfolio](https://profileyasin.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/yasin-fallahati-490666444/)** · **[Telegram](https://t.me/yasinfallahatiiii)**
 
 <div dir="rtl">
 
@@ -12,7 +18,7 @@ I build Persian-first web products and automate everyday work, from managing cla
 
 </div>
 
-## Selected work · پروژه‌های منتخب
+## 🚀 Selected work · پروژه‌های منتخب
 
 [![Postino: Story builder / video workflow](./assets/portfolio-postino.svg)](https://postino-studio-demo.vercel.app/panel/#stories)
 
@@ -30,12 +36,19 @@ I build Persian-first web products and automate everyday work, from managing cla
 
 رابط صوتی تلگرام برای دسکتاپ لینوکس با مدل محلی.
 
-## Technical focus · مهارت‌ها
+## 🛠️ Technical focus · مهارت‌ها
 
-- **Web & APIs:** Python, Django, FastAPI, Flask, JavaScript, Next.js
-- **Databases:** SQL, PostgreSQL, relational modeling
-- **AI & data:** machine learning and deep learning fundamentals, model evaluation, NumPy, Matplotlib
-- **Automation:** Git, Docker, Linux, n8n, Telegram bots and API integrations
+| Area | Tools and skills |
+| --- | --- |
+| **Web & APIs** | Python · Django · FastAPI · Flask · JavaScript · Next.js |
+| **Databases** | SQL · PostgreSQL · relational modeling |
+| **AI & data** | Machine learning and deep learning fundamentals · model evaluation · NumPy · Matplotlib |
+| **Automation** | Git · Docker · Linux · n8n · Telegram bots · API integrations |
+
+## 📊 GitHub activity
+
+[Contribution history](https://github.com/yasinfallahati#year-list-container) · [Browse repositories](https://github.com/yasinfallahati?tab=repositories)
+
 
 <details>
 <summary>Course certificates · گواهی دوره‌ها</summary>
