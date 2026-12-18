@@ -1,40 +1,44 @@
-<p align="center">
-  <img src="./assets/profile-header.svg" alt="Yasin Fallahati Mojavari | Full-stack development, AI automation, and data" width="100%">
-</p>
+<img src="./assets/portfolio-hero.svg" width="1200" alt="Yasin Fallahati Mojavari, full-stack developer and AI automation builder">
 
 # Yasin Fallahati Mojavari
 
-**Full-stack developer & AI automation builder** · [Portfolio source](https://github.com/yasinfallahati/Yasin_information) · [LinkedIn](https://www.linkedin.com/in/yasin-fallahati-490666444/) · [Telegram](https://t.me/yasinfallahatiiii)
+I build Persian-first web products and automate everyday work, from managing classrooms to preparing content for small businesses.
 
-I build Persian-first web products and automation. My recent work spans school operations, content workflows for small businesses, and a Persian tech publication.
+**[Portfolio](https://profileyasin.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/yasin-fallahati-490666444/)** · **[Telegram](https://t.me/yasinfallahatiiii)**
 
 <div dir="rtl">
 
-**یاسین فلاحتی مجاوری** هستم. محصول وب و ابزار اتوماسیون می‌سازم. پروژه‌های اصلی‌ام همیار مدرسه، پستینو و نبض فردا هستند. یادگیری ماشین، یادگیری عمیق و پایگاه داده را هم به مهارت‌هایم اضافه کرده‌ام؛ تمرین‌های یادگیری ماشین و یادگیری عمیق هنوز در گیت‌هاب منتشر نشده‌اند.
+**یاسین فلاحتی مجاوری** هستم. محصول وب فارسی و ابزار اتوماسیون می‌سازم؛ از مدیریت مدرسه تا آماده‌سازی محتوا برای کسب‌وکارهای کوچک.
 
 </div>
 
-## Selected projects
+## Selected work · پروژه‌های منتخب
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **SchoolHelper · همیار مدرسه** | A Persian school-management platform for attendance, grading, and day-to-day school operations. | [Source](https://github.com/yasinfallahati/Hamrah-Madrese) |
-| **Postino · پستینو** | An in-development content and operations toolkit for Instagram businesses, with an editable story builder and video-editing workflow. | [Public demo](https://postino-studio-demo.vercel.app/panel/#stories) |
-| **Nabz Farda · نبض فردا** | A Persian publication covering AI, technology, and gaming, with an automated edition-building workflow. | [Live site](https://nabz-farda.vercel.app/) · [Source](https://github.com/yasinfallahati/nabz-farda) |
-| **Voice Desk** | A local-first Telegram interface for a Linux desktop, with speech recognition and a local model. | [Source](https://github.com/yasinfallahati/voice-desk) |
+[![Postino: Story builder / video workflow](./assets/portfolio-postino.svg)](https://postino-studio-demo.vercel.app/panel/#stories)
 
-## Skills
+پیش‌نمایش استوری‌ساز و گردش کار تدوین؛ لینک به نسخهٔ دموست.
 
-| Area | Focus |
-| --- | --- |
-| **Backend & web** | Python, Django, FastAPI, Flask, REST APIs, JavaScript, and Next.js |
-| **Databases** | SQL, PostgreSQL, relational modeling, and working with application data |
-| **Machine learning & deep learning** | Model-building and evaluation fundamentals; learning projects not yet published here |
-| **Data & visualization** | NumPy, data preparation, and Matplotlib |
-| **Automation & tooling** | Git, Docker, Linux, n8n, Telegram bots, and API integrations |
+[![SchoolHelper: Attendance / grades / operations](./assets/portfolio-schoolhelper.svg)](https://github.com/yasinfallahati/Hamrah-Madrese)
+
+مدیریت حضور و غیاب، نمره و کارهای روزمرهٔ مدرسه.
+
+[![Nabz Farda: AI / technology / gaming](./assets/portfolio-nabz-farda.svg)](https://nabz-farda.vercel.app/)
+
+رسانهٔ فارسی هوش مصنوعی، فناوری و بازی. · [Source code](https://github.com/yasinfallahati/nabz-farda)
+
+[![Voice Desk: Speech recognition / local models](./assets/portfolio-voice-desk.svg)](https://github.com/yasinfallahati/voice-desk)
+
+رابط صوتی تلگرام برای دسکتاپ لینوکس با مدل محلی.
+
+## Technical focus · مهارت‌ها
+
+- **Web & APIs:** Python, Django, FastAPI, Flask, JavaScript, Next.js
+- **Databases:** SQL, PostgreSQL, relational modeling
+- **AI & data:** machine learning and deep learning fundamentals, model evaluation, NumPy, Matplotlib
+- **Automation:** Git, Docker, Linux, n8n, Telegram bots and API integrations
 
 <details>
-<summary>Course certificates</summary>
+<summary>Course certificates · گواهی دوره‌ها</summary>
 
 - [Docker Fundamentals · FaraDars](./assets/certificate-docker-fundamentals.jpg)
 - [Artificial Intelligence Product Management · FaraDars](./assets/certificate-ai-product-management.jpg)
