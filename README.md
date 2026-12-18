@@ -65,7 +65,7 @@ dev.say_hi()
 ```
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/aaronsilber/aaronsilber/master/assets/lines.gif" width="100%">
+<img src="./assets/profile-motion-divider.svg" width="860" alt="">
 </div>
 
 <a name="technical-skills"></a>
@@ -224,12 +224,12 @@ Phase 4️⃣   → 🌐 Full-Stack Excellence (Planning)
 
 ## 💡 Featured Projects · پروژه‌های منتخب
 
-| Project | What it does | Explore |
-| --- | --- | --- |
-| **SchoolHelper · همیار مدرسه** | Attendance, grading, and day-to-day school operations | [Source](https://github.com/yasinfallahati/Hamrah-Madrese) |
-| **Postino · پستینو** | Editable stories and video-editing workflows for businesses | [Public demo](https://postino-studio-demo.vercel.app/panel/#stories) |
-| **Nabz Farda · نبض فردا** | Persian coverage of AI, technology, and gaming | [Live site](https://nabz-farda.vercel.app/) · [Source](https://github.com/yasinfallahati/nabz-farda) |
-| **Voice Desk** | Local-first voice commands for a Linux desktop through Telegram | [Source](https://github.com/yasinfallahati/voice-desk) |
+<table>
+<tr><td align="center" width="50%"><a href="https://github.com/yasinfallahati/Hamrah-Madrese"><img src="./assets/motion-project-schoolhelper.svg" width="420" alt="SCHOOLHELPER: School management"></a></td><td align="center" width="50%"><a href="https://postino-studio-demo.vercel.app/panel/#stories"><img src="./assets/motion-project-postino.svg" width="420" alt="POSTINO: Content workflow"></a></td></tr>
+<tr><td align="center" width="50%"><a href="https://nabz-farda.vercel.app/"><img src="./assets/motion-project-nabz.svg" width="420" alt="NABZ FARDA: Persian tech media"></a></td><td align="center" width="50%"><a href="https://github.com/yasinfallahati/voice-desk"><img src="./assets/motion-project-voicedesk.svg" width="420" alt="VOICE DESK: Local AI automation"></a></td></tr>
+</table>
+
+[SchoolHelper: منبع](https://github.com/yasinfallahati/Hamrah-Madrese) · [پستینو: دمو](https://postino-studio-demo.vercel.app/panel/#stories) · [نبض فردا: کد منبع](https://github.com/yasinfallahati/nabz-farda) · [Voice Desk: منبع](https://github.com/yasinfallahati/voice-desk)
 
 ---
 
